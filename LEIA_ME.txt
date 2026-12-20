@@ -1,0 +1,11 @@
+FALA FÁCIL — PROJETO ANDROID PRONTO PARA GERAR APK NO GITHUB
+
+Como gerar seu APK sem instalar nada no computador:
+1. Extraia este arquivo .zip em uma pasta no seu PC.
+2. Crie uma conta gratuita em https://github.com (se ainda não tiver).
+3. Clique em "New" para criar um repositório novo (pode deixar Public ou Private).
+4. Clique em "uploading an existing file" e arraste TODOS os arquivos e pastas de dentro desta pasta (atenção: inclua a pasta oculta .github).
+5. Role até embaixo e clique em "Commit changes".
+6. Vá na aba "Actions" do repositório — você verá "Gerar APK Fala Facil" rodando (leva 2 a 3 minutos).
+7. Quando ficar verde, clique nele, desça até "Artifacts" e clique em "FalaFacil-APK" para baixar.
+8. Extraia o arquivo baixado, pegue o app-debug.apk, mande para o celular (WhatsApp/Drive) e instale!
